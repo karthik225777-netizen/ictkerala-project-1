@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterpiece Breakdown - Aura Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #fafafa; }
+        .serif-font { font-family: 'Playfair Display', serif; }
+        .img-hero-frame { max-height: 550px; object-fit: cover; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .similar-card img { transition: transform 0.3s; }
+        .similar-card:hover img { transform: scale(1.04); }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom py-3">
+    <div class="container">
+        <a class="navbar-brand serif-font fw-bold text-dark text-decoration-none fs-3" href="index.html">AURA</a>
+        <a class="btn btn-sm btn-outline-secondary rounded-pill" href="gallery.html">&larr; Back to Exhibition</a>
+    </div>
+</nav>
+
+<main class="container py-5">
+    <div class="row g-5 align-items-center">
+        <!-- Image display column -->
+        <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1580136579312-94651dfd596d?q=80&w=800" class="img-fluid img-hero-frame w-100" alt="Main Work">
+        </div>
+       
+        <!-- Details column -->
+        <div class="col-lg-6">
+            <span class="badge bg-dark px-3 py-2 rounded-pill mb-3">Masterpiece Showcase #1</span>
+            <h1 class="serif-font display-4 fw-bold mb-2">The Starry Night</h1>
+            <h4 class="text-secondary fw-normal mb-4">By Vincent van Gogh &bull; <span class="fw-medium text-dark">1889</span></h4>
+           
+            <hr class="my-4">
+           
+            <h5 class="fw-bold mb-3">Historical Overview</h5>
+            <p class="text-muted leading-relaxed mb-4">
+                Painted from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an idealized village. It illustrates the artist's turbulent emotional state through swirling dynamic brushwork.
+            </p>
+        </div>
+    </div>
+
+    <!-- Related Pieces Section -->
+    <section class="mt-5 pt-5 border-top">
+        <h3 class="serif-font fw-bold mb-4">Similar Works in this Category</h3>
+        <div class="row g-4">
+            <div class="col-6 col-md-4">
+                <div class="card h-100 border-0 bg-transparent similar-card">
+                    <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?q=80&w=400" class="rounded-3 img-fluid object-fit-cover mb-2" style="height:200px; width:100%" alt="Similar">
+                    <h6 class="mb-0 fw-bold">Mona Lisa</h6>
+                    <small class="text-muted">Leonardo da Vinci</small>
+                </div>
+            </div>
+            <div class="col-6 col-md-4">
+                <div class="card h-100 border-0 bg-transparent similar-card">
+                    <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=400" class="rounded-3 img-fluid object-fit-cover mb-2" style="height:200px; width:100%" alt="Similar">
+                    <h6 class="mb-0 fw-bold">The Scream</h6>
+                    <small class="text-muted">Edvard Munch</small>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>
+

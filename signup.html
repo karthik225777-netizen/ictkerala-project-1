@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Gallery - Sign Up</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .gallery-brand {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        .btn-dark {
+            transition: all 0.3s ease;
+        }
+        .btn-dark:hover {
+            transform: translateY(-2px);
+        }
+        @keyframes fadeInUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+            <div class="text-center mb-4">
+                <h1 class="gallery-brand text-dark fw-bold">AURA GALLERY</h1>
+                <p class="text-muted">Create an account to explore global masterpieces</p>
+            </div>
+            <div class="card p-4 p-md-5 bg-white">
+                <h3 class="fw-bold mb-4 text-center">Register</h3>
+                <form action="login.html" method="GET">
+                    <div class="mb-3">
+                        <label class="form-label text-secondary small fw-medium">Full Name</label>
+                        <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="John Doe">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label text-secondary small fw-medium">Email Address</label>
+                        <input type="email" class="form-control form-control-lg bg-light border-0" placeholder="john@example.com">
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label text-secondary small fw-medium">Create Password</label>
+                        <input type="password" class="form-control form-control-lg bg-light border-0" placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn btn-dark btn-lg w-100 mb-3 py-3">Create Account</button>
+                    <p class="text-center small text-muted mb-0">Already registered? <a href="login.html" class="text-dark fw-bold text-decoration-none">Sign In</a></p>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
